@@ -1,0 +1,20 @@
+{
+  "name": "openapi_core",
+  "package": "openapi-core",
+  "version": "1.0.0",
+  "title": "مكتبة openapi_core — عميل ومدقق OpenAPI للغة APL",
+  "description": "عميل ومدقق OpenAPI. كلمات عربية للغة APL تلف حزمة openapi_core.",
+  "entry": "openapi_core_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "openapi-core"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "openapi_core"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-openapi_core"
+}
